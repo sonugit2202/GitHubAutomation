@@ -1,0 +1,40 @@
+//1.  Login 
+
+// Login with valid credentials
+// Login with invalid password
+// Login with empty fields
+// Login with invalid username
+// Verify “Forgot Password” link
+
+//2. GitHub Home Page Test Cases
+
+//Verify user dashboard loads
+//Verify repository list visibled
+//Verify search repository
+//Search non-existing repo
+// /Verify navigation menu links
+
+
+//3. Create Repository Page Test Cases
+    //Create repository with valid name
+    // /Create repo without name
+    // /Create repo with duplicate name
+    // /Create private repository
+    // /Initialize repo with README
+
+
+//4. Issues Page Test Cases
+
+    //Create new issue
+    //Create issue without title
+    //Close an issue
+    //Add comment to issue
+    //Create issue in repo without permission
+
+//5. Logout Test Cases
+
+    //Logout from GitHub
+    //Access dashboard after logout
+    //Verify session cleared after logout
+    //Logout using multiple tabs
+    // /Click browser back after logout
